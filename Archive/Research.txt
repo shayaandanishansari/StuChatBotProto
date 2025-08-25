@@ -1,0 +1,43 @@
+How ChatGPT works (transformers, pretraining, RLHF)
+
+
+Tokenization (Byte Pair Encoding or SentencePiece)
+
+
+Attention mechanism (scaled dot-product attention)
+
+
+Prompt engineering techniques (few-shot, zero-shot, system prompts)
+
+
+Function calling and tools (OpenAI-style tool use)
+
+
+Memory in conversations (buffer, summary, embeddings)
+
+
+Open-source LLMs: Phi-2, TinyLlama, Mistral
+
+
+Fine-tuning vs instruction-tuning vs RAG
+
+
+Chatbot architecture from scratch (nanoGPT, minGPT)
+
+
+Evaluation of LLM outputs (BLEU, ROUGE, human eval)
+
+
+Chat flow management (intents, context, fallback)
+
+
+Agent pipelines (goal-solving with LLMs)
+
+
+When to use GPT vs hardcoded logic
+
+
+Function schemas and tool design
+
+
+Use of embeddings for memory
